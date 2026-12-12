@@ -1,0 +1,11 @@
+RETAIL360 | Sales & Profitability Analysis
+Dataset sintetico generado para portfolio; no contiene datos reales ni personales.
+Periodo: enero 2024 a diciembre 2025. Moneda: USD. CSV UTF-8, separador coma, decimal punto.
+
+customers.csv: customer_id (clave), region, city, segment, signup_date.
+products.csv: product_id (clave), product_name, category, subcategory, list_price, standard_cost.
+sales.csv: sale_line_id (clave esperada por renglon), order_id (identificador de pedido, puede repetirse), order_date, customer_id, product_id, quantity, unit_price, unit_cost, discount_pct (0.20 representa 20%), channel, status.
+
+Granularidad de sales: un renglon por producto dentro de un pedido. Los precios y costos de sales son historicos; los de products son de referencia.
+Reglas: Completed = venta reconocida; Cancelled y Returned se excluyen de ingresos y costos reconocidos para este caso simplificado. No existen devoluciones parciales. Importe neto = quantity * unit_price * (1 - discount_pct). Costo = quantity * unit_cost. Ganancia bruta = importe neto - costo. No se incluyen impuestos, fletes ni gastos operativos.
+Los datos incluyen algunas incidencias deliberadas para practicar calidad de datos. Conservar archivos originales y documentar cambios.

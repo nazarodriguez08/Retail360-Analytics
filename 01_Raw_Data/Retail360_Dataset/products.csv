@@ -1,0 +1,73 @@
+product_id,product_name,category,subcategory,list_price,standard_cost
+P001,Laptop 14,Technology,Computers,763.80,541.23
+P002,Laptop 15,Technology,Computers,843.55,738.57
+P003,Mini PC,Technology,Computers,527.59,385.20
+P004,Desktop PC,Technology,Computers,545.97,424.06
+P005,Monitor 24,Technology ,Computers,621.90,494.26
+P006,Monitor 27,Technology ,Computers,169.86,130.65
+P007,Wireless Headphones,Technology,Audio,507.11,381.04
+P008,Bluetooth Speaker,Technology,Audio,706.01,501.18
+P009,USB Microphone,Technology,Audio,227.54,165.71
+P010,Gaming Headset,Technology,Audio,749.51,663.37
+P011,Earbuds,Technology ,Audio,423.09,324.43
+P012,Soundbar,Technology,Audio,223.43,170.52
+P013,WiFi Router,Technology,Networking,790.36,711.06
+P014,Mesh Router,Technology,Networking,100.87,86.41
+P015,Ethernet Switch,Technology,Networking,614.16,455.52
+P016,USB Hub,Technology,Networking,152.05,131.54
+P017,Webcam,Technology,Networking,139.28,119.48
+P018,Docking Station,Technology,Networking,320.81,270.06
+P019,Blender,Home,Kitchen,324.80,194.64
+P020,Toaster,Home,Kitchen,37.49,26.14
+P021,Coffee Maker,Home,Kitchen,72.97,39.89
+P022,Air Fryer,Home ,Kitchen,44.17,31.52
+P023,Electric Kettle,Home,Kitchen,210.65,135.89
+P024,Cookware Set,Home,Kitchen,95.54,50.39
+P025,Desk Chair,Home,Furniture,86.45,48.38
+P026,Side Table,Home,Furniture,214.00,116.59
+P027,Bookshelf,Home,Furniture,33.24,20.09
+P028,Desk,Home,Furniture,30.08,15.88
+P029,Storage Cabinet,Home,Furniture,244.34,144.71
+P030,Floor Lamp,Home,Furniture,41.01,26.94
+P031,Wall Clock,Home,Decor,347.75,228.10
+P032,Throw Pillow,Home,Decor,160.94,95.72
+P033,Table Lamp,Home,Decor,65.62,39.78
+P034,Mirror,Home,Decor,195.43,109.28
+P035,Area Rug,Home,Decor,196.50,117.89
+P036,Curtain Set,Home,Decor,267.90,132.30
+P037,Cotton Shirt,Clothing,Tops,57.53,33.18
+P038,Polo Shirt,Clothing,Tops,52.80,19.86
+P039,Hoodie,Clothing,Tops,110.01,45.80
+P040,Sweater,Clothing,Tops,102.55,56.31
+P041,T-Shirt,Clothing,Tops,77.19,40.21
+P042,Jacket,Clothing,Tops,51.62,20.86
+P043,Jeans,Clothing,Bottoms,109.77,45.86
+P044,Chinos,Clothing,Bottoms,81.22,41.60
+P045,Joggers,Clothing,Bottoms,64.06,30.44
+P046,Shorts,Clothing,Bottoms,33.68,13.23
+P047,Leggings,Clothing,Bottoms,36.63,19.26
+P048,Cargo Pants,Clothing,Bottoms,90.95,35.36
+P049,Running Shoes,Clothing,Footwear,42.41,16.89
+P050,Casual Sneakers,Clothing,Footwear,88.25,38.05
+P051,Boots,Clothing,Footwear,101.43,51.20
+P052,Sandals,Clothing,Footwear,52.70,27.88
+P053,Slip-On Shoes,Clothing ,Footwear,66.28,32.29
+P054,Walking Shoes,Clothing,Footwear,91.65,50.27
+P055,Backpack,Accessories,Bags,48.45,14.12
+P056,Laptop Sleeve,Accessories,Bags,78.35,34.04
+P057,Tote Bag,Accessories,Bags,17.48,4.92
+P058,Travel Bag,Accessories,Bags,15.41,4.68
+P059,Crossbody Bag,Accessories,Bags,63.08,16.10
+P060,Duffel Bag,Accessories,Bags,44.17,17.10
+P061,Sunglasses,Accessories,Personal,39.11,16.94
+P062,Wallet,Accessories,Personal,14.96,6.30
+P063,Watch,Accessories,Personal,72.49,24.78
+P064,Belt,Accessories,Personal,14.16,5.88
+P065,Scarf,Accessories,Personal,27.21,8.42
+P066,Cap,Accessories,Personal,33.23,11.76
+P067,Phone Case,Accessories,Mobile,65.28,23.92
+P068,Charging Cable,Accessories,Mobile,74.67,29.31
+P069,Power Bank,Accessories,Mobile,14.01,4.86
+P070,Phone Stand,Accessories,Mobile,21.79,10.47
+P071,Screen Protector,Accessories,Mobile,12.48,3.97
+P072,Wall Charger,Accessories,Mobile,24.09,9.17

@@ -1,0 +1,801 @@
+customer_id,region,city,segment,signup_date
+C0001,South,Atlanta,Consumer,2021-06-24
+C0002,South,Charlotte,Consumer,2022-01-16
+C0003,East,New York,Consumer,2021-09-01
+C0004,Central,Dallas,Consumer,2023-02-25
+C0005,South,Atlanta,Small Business,2021-11-06
+C0006,East,Boston,Consumer,2023-07-09
+C0007,Central,Denver,Corporate,2022-02-17
+C0008,South,Atlanta,Consumer,2023-12-26
+C0009,East,Philadelphia,Consumer,2022-11-08
+C0010,West,San Francisco,Consumer,2021-02-02
+C0011,West,Los Angeles,Consumer,2023-02-06
+C0012,East,Boston,Consumer,2023-03-14
+C0013,South,Miami,Consumer,2023-09-29
+C0014,East,Boston,Consumer,2023-12-31
+C0015,West,Seattle,Consumer,2022-02-20
+C0016,Central,Chicago,Corporate,2023-05-06
+C0017,West,Seattle,Corporate,2023-01-15
+C0018,East,New York,Consumer,2021-09-22
+C0019,East,Boston,Small Business,2021-09-17
+C0020,East,New York,Consumer,2022-02-16
+C0021,East,Philadelphia,Consumer,2023-09-22
+C0022,South,Charlotte,Consumer,2023-05-01
+C0023,West,San Francisco,Consumer,2023-03-27
+C0024,West,Seattle,Consumer,2022-04-12
+C0025,East,Philadelphia,Consumer,2023-01-22
+C0026,West,Los Angeles,Consumer,2022-04-10
+C0027,East,New York,Consumer,2022-09-28
+C0028,Central,Dallas,Corporate,2023-12-12
+C0029,Central,Denver,Consumer,2023-11-11
+C0030,East,New York,Consumer,2023-08-23
+C0031,East,Philadelphia,Consumer,2021-05-12
+C0032,Central,Chicago,Corporate,2023-04-29
+C0033,East,Philadelphia,Consumer,2022-10-31
+C0034,East,Boston,Consumer,2023-06-19
+C0035,East,Boston,Small Business,2021-05-08
+C0036,East,New York,Consumer,2023-03-18
+C0037,East,Boston,Small Business,2023-03-30
+C0038,Central,Dallas,Consumer,2021-03-09
+C0039,West,Seattle,Consumer,2021-06-10
+C0040,South,Charlotte,Consumer,2023-08-27
+C0041,Central,Denver,Small Business,2022-08-08
+C0042,Central,Dallas,Corporate,2021-08-05
+C0043,Central,Dallas,Consumer,2023-06-03
+C0044,South,Miami,Consumer,2023-06-19
+C0045,Central,Chicago,Consumer,2021-10-12
+C0046,West,San Francisco,Consumer,2022-05-23
+C0047,South,Miami,Consumer,2023-05-22
+C0048,East,New York,Corporate,2022-12-30
+C0049,West,Seattle,Small Business,2021-12-26
+C0050,West,San Francisco,Corporate,2022-10-12
+C0051,West,Los Angeles,Corporate,2023-04-07
+C0052,South,Charlotte,Small Business,2023-02-27
+C0053,East,Philadelphia,Consumer,2023-02-27
+C0054,West,San Francisco,Consumer,2022-03-05
+C0055,Central,Chicago,Consumer,2022-05-30
+C0056,West,Los Angeles,Corporate,2022-05-04
+C0057,West,San Francisco,Corporate,2022-07-21
+C0058,Central,Denver,Consumer,2022-08-29
+C0059,West,Seattle,Consumer,2022-06-18
+C0060,East,Philadelphia,Small Business,2022-06-10
+C0061,West,Los Angeles,Small Business,2022-02-01
+C0062,East,Philadelphia,Corporate,2022-02-18
+C0063,West,Los Angeles,Consumer,2021-03-21
+C0064,Central,Chicago,Corporate,2022-11-05
+C0065,West,San Francisco,Consumer,2023-08-03
+C0066,West,Los Angeles,Consumer,2021-05-16
+C0067,West,Seattle,Consumer,2022-06-22
+C0068,East,Philadelphia,Consumer,2023-06-24
+C0069,East,New York,Small Business,2022-09-28
+C0070,West,Seattle,Corporate,2021-04-20
+C0071,East,Boston,Consumer,2023-12-21
+C0072,West,San Francisco,Consumer,2023-07-22
+C0073,West,Los Angeles,Corporate,2021-01-28
+C0074,West,San Francisco,Consumer,2022-09-15
+C0075,East,New York,Consumer,2021-10-17
+C0076,South,Miami,Consumer,2022-10-10
+C0077,South,Atlanta,Corporate,2021-09-21
+C0078,West,Los Angeles,Consumer,2021-11-27
+C0079,Central,,Consumer,2022-05-04
+C0080,South,Charlotte,Consumer,2022-09-25
+C0081,East,Philadelphia,Consumer,2022-12-09
+C0082,Central,,Corporate,2023-03-17
+C0083,East,Boston,Consumer,2023-08-02
+C0084,East,New York,Consumer,2023-10-23
+C0085,Central,Denver,Consumer,2021-03-30
+C0086,Central,Dallas,Consumer,2023-01-20
+C0087,West,Seattle,Consumer,2022-09-01
+C0088,Central,Chicago,Small Business,2022-09-01
+C0089,East,Philadelphia,Small Business,2021-08-09
+C0090,South,Miami,Corporate,2023-01-26
+C0091,East,New York,Consumer,2021-06-05
+C0092,South,Miami,Consumer,2023-04-27
+C0093,West,San Francisco,Consumer,2023-01-15
+C0094,East,Philadelphia,Consumer,2023-10-13
+C0095,East,New York,Consumer,2021-02-04
+C0096,East,Boston,Consumer,2021-03-23
+C0097,West,San Francisco,Consumer,2023-10-17
+C0098,South,Charlotte,Consumer,2022-11-05
+C0099,Central,Dallas,Consumer,2022-01-29
+C0100,East,Philadelphia,Consumer,2022-11-04
+C0101,West,Los Angeles,Corporate,2021-08-03
+C0102,West,San Francisco,Corporate,2022-04-02
+C0103,West,San Francisco,Corporate,2022-07-29
+C0104,West,,Consumer,2023-08-30
+C0105,Central,Dallas,Consumer,2023-04-02
+C0106,Central,Denver,Consumer,2023-05-15
+C0107,West,Los Angeles,Small Business,2021-07-06
+C0108,South,Miami,Consumer,2022-11-21
+C0109,West,Los Angeles,Corporate,2022-03-03
+C0110,East,Philadelphia,Consumer,2022-02-19
+C0111,East,New York,Small Business,2022-05-09
+C0112,South,Charlotte,Consumer,2023-10-09
+C0113,East,Boston,Small Business,2021-05-27
+C0114,South,Miami,Consumer,2022-04-17
+C0115,East,Philadelphia,Consumer,2023-01-01
+C0116,Central,Chicago,Small Business,2022-07-31
+C0117,West,Seattle,Consumer,2021-08-26
+C0118,West,San Francisco,Small Business,2022-10-18
+C0119,South,Miami,Consumer,2023-04-10
+C0120,East,New York,Consumer,2021-02-08
+C0121,West,San Francisco,Consumer,2022-02-26
+C0122,Central,Chicago,Corporate,2023-01-02
+C0123,West,Seattle,Consumer,2022-12-05
+C0124,South,Miami,Consumer,2023-01-09
+C0125,East,Boston,Corporate,2022-07-12
+C0126,West,Los Angeles,Consumer,2023-09-29
+C0127,East,New York,Consumer,2023-03-13
+C0128,East,New York,Corporate,2023-08-28
+C0129,East,Philadelphia,Corporate,2021-04-12
+C0130,Central,Chicago,Corporate,2022-05-02
+C0131,West,Seattle,Small Business,2022-08-14
+C0132,Central,Denver,Consumer,2023-08-21
+C0133,West,San Francisco,Small Business,2021-11-22
+C0134,Central,Denver,Consumer,2023-08-21
+C0135,West,Seattle,Consumer,2021-07-24
+C0136,West,Los Angeles,Corporate,2022-08-07
+C0137,East,New York,Consumer,2022-09-03
+C0138,Central,Denver,Consumer,2023-03-22
+C0139,East,New York,Consumer,2021-09-27
+C0140,West,San Francisco,Consumer,2022-06-15
+C0141,East,New York,Consumer,2022-11-26
+C0142,West,San Francisco,Consumer,2023-03-20
+C0143,South,Miami,Consumer,2023-07-16
+C0144,South,Miami,Corporate,2021-03-22
+C0145,South,Miami,Corporate,2021-01-02
+C0146,West,Los Angeles,Consumer,2022-07-27
+C0147,South,Charlotte,Consumer,2023-09-10
+C0148,West,San Francisco,Small Business,2022-03-05
+C0149,East,Philadelphia,Consumer,2023-04-15
+C0150,Central,Dallas,Consumer,2023-10-26
+C0151,Central,Dallas,Consumer,2022-05-05
+C0152,East,Philadelphia,Consumer,2022-04-23
+C0153,South,Charlotte,Consumer,2023-05-17
+C0154,South,Miami,Consumer,2021-08-14
+C0155,West,Seattle,Consumer,2022-06-02
+C0156,South,Atlanta,Consumer,2021-05-06
+C0157,West,Seattle,Consumer,2021-05-05
+C0158,West,Los Angeles,Small Business,2023-10-17
+C0159,East,Philadelphia,Consumer,2021-12-01
+C0160,West,San Francisco,Small Business,2021-08-15
+C0161,East,Boston,Small Business,2023-05-04
+C0162,South,Charlotte,Consumer,2022-09-03
+C0163,South,Atlanta,Small Business,2021-11-08
+C0164,West,Los Angeles,Corporate,2023-08-18
+C0165,Central,Dallas,Corporate,2023-06-22
+C0166,West,San Francisco,Small Business,2023-12-07
+C0167,Central,Dallas,Consumer,2023-11-11
+C0168,South,Atlanta,Consumer,2023-11-27
+C0169,South,Charlotte,Consumer,2021-12-15
+C0170,Central,Chicago,Small Business,2021-02-17
+C0171,West,San Francisco,Small Business,2021-09-17
+C0172,East,Boston,Consumer,2022-12-06
+C0173,West,Seattle,Corporate,2023-09-28
+C0174,East,Philadelphia,Corporate,2023-10-04
+C0175,West,Los Angeles,Consumer,2023-07-04
+C0176,West,Seattle,Consumer,2021-08-22
+C0177,West,Los Angeles,Consumer,2022-03-04
+C0178,East,Philadelphia,Consumer,2023-02-04
+C0179,South,Miami,Consumer,2021-11-18
+C0180,West,San Francisco,Corporate,2021-04-07
+C0181,West,San Francisco,Consumer,2023-01-13
+C0182,Central,Denver,Consumer,2021-04-12
+C0183,West,Seattle,Consumer,2021-04-03
+C0184,West,San Francisco,Consumer,2022-05-14
+C0185,Central,Dallas,Consumer,2021-11-04
+C0186,West,Seattle,Consumer,2022-11-10
+C0187,South,Charlotte,Consumer,2022-01-06
+C0188,East,New York,Consumer,2021-04-25
+C0189,South,Miami,Consumer,2022-07-26
+C0190,East,Boston,Consumer,2021-09-12
+C0191,West,Los Angeles,Corporate,2022-01-04
+C0192,Central,Denver,Small Business,2021-03-14
+C0193,West,Los Angeles,Consumer,2022-05-07
+C0194,West,Seattle,Small Business,2022-09-09
+C0195,Central,Chicago,Consumer,2021-07-03
+C0196,West,San Francisco,Corporate,2022-10-06
+C0197,Central,Dallas,Consumer,2022-04-09
+C0198,Central,Denver,Small Business,2023-01-19
+C0199,East,Philadelphia,Consumer,2021-04-05
+C0200,East,New York,Small Business,2022-11-15
+C0201,Central,Chicago,Consumer,2023-06-05
+C0202,Central,Denver,Consumer,2022-04-12
+C0203,Central,Dallas,Consumer,2021-08-17
+C0204,East,New York,Small Business,2022-09-27
+C0205,South,Miami,Consumer,2022-12-07
+C0206,Central,Dallas,Corporate,2023-07-02
+C0207,East,Boston,Consumer,2021-12-13
+C0208,Central,Dallas,Consumer,2022-09-06
+C0209,Central,Denver,Consumer,2022-02-01
+C0210,West,San Francisco,Small Business,2022-10-23
+C0211,Central,Chicago,Corporate,2022-03-31
+C0212,Central,Dallas,Consumer,2021-02-15
+C0213,East,Boston,Consumer,2023-10-25
+C0214,East,Philadelphia,Corporate,2023-01-01
+C0215,West,Seattle,Corporate,2022-04-11
+C0216,East,Philadelphia,Corporate,2021-03-21
+C0217,South,Charlotte,Consumer,2021-01-12
+C0218,East,Boston,Small Business,2021-03-07
+C0219,East,New York,Consumer,2022-07-01
+C0220,South,Atlanta,Consumer,2021-12-27
+C0221,Central,Dallas,Small Business,2022-04-12
+C0222,South,Miami,Corporate,2022-04-19
+C0223,East,New York,Small Business,2023-03-25
+C0224,West,San Francisco,Small Business,2021-01-21
+C0225,West,Los Angeles,Corporate,2023-04-17
+C0226,Central,Dallas,Consumer,2023-06-09
+C0227,East,New York,Consumer,2023-11-09
+C0228,South,Atlanta,Small Business,2021-03-13
+C0229,Central,Denver,Small Business,2023-01-23
+C0230,West,Seattle,Consumer,2021-02-18
+C0231,Central,Denver,Corporate,2021-08-02
+C0232,East,Philadelphia,Consumer,2021-05-28
+C0233,South,Charlotte,Consumer,2022-09-21
+C0234,Central,Chicago,Consumer,2021-10-12
+C0235,East,New York,Corporate,2021-10-12
+C0236,East,New York,Consumer,2022-01-28
+C0237,West,San Francisco,Consumer,2023-05-07
+C0238,Central,Denver,Small Business,2022-11-18
+C0239,South,Atlanta,Small Business,2022-07-31
+C0240,Central,Denver,Small Business,2021-12-26
+C0241,South,Charlotte,Corporate,2022-06-07
+C0242,East,Boston,Corporate,2022-06-11
+C0243,East,New York,Corporate,2021-02-22
+C0244,South,Miami,Consumer,2023-05-22
+C0245,Central,Dallas,Consumer,2022-04-08
+C0246,East,Boston,Consumer,2021-12-18
+C0247,West,San Francisco,Small Business,2023-10-24
+C0248,West,San Francisco,Consumer,2023-05-27
+C0249,West,San Francisco,Consumer,2023-11-17
+C0250,East,Boston,Consumer,2021-08-18
+C0251,East,New York,Consumer,2021-05-21
+C0252,East,Philadelphia,Consumer,2022-07-25
+C0253,East,Boston,Consumer,2022-05-10
+C0254,Central,Denver,Corporate,2021-11-13
+C0255,Central,Dallas,Consumer,2021-06-20
+C0256,South,Charlotte,Consumer,2021-03-16
+C0257,East,Philadelphia,Consumer,2021-12-02
+C0258,West,Los Angeles,Consumer,2022-11-06
+C0259,Central,Dallas,Consumer,2023-01-23
+C0260,West,San Francisco,Consumer,2023-12-28
+C0261,West,Los Angeles,Corporate,2021-05-25
+C0262,West,Los Angeles,Consumer,2021-08-20
+C0263,East,Boston,Corporate,2023-12-27
+C0264,East,New York,Consumer,2022-08-08
+C0265,West,Los Angeles,Consumer,2021-06-17
+C0266,East,Philadelphia,Corporate,2021-03-05
+C0267,West,Los Angeles,Corporate,2022-09-19
+C0268,West,Los Angeles,Consumer,2022-12-23
+C0269,South,,Corporate,2022-05-08
+C0270,East,Boston,Corporate,2021-12-17
+C0271,West,Seattle,Consumer,2022-01-25
+C0272,East,Philadelphia,Consumer,2021-12-19
+C0273,West,Seattle,Consumer,2021-08-31
+C0274,East,Boston,Consumer,2022-11-03
+C0275,Central,Denver,Consumer,2021-12-22
+C0276,West,San Francisco,Corporate,2021-08-24
+C0277,Central,Chicago,Consumer,2021-04-19
+C0278,South,Miami,Consumer,2023-08-05
+C0279,West,San Francisco,Consumer,2023-03-03
+C0280,South,Atlanta,Consumer,2023-08-09
+C0281,East,Philadelphia,Consumer,2021-07-18
+C0282,West,,Corporate,2022-01-26
+C0283,South,Charlotte,Corporate,2023-04-29
+C0284,Central,Denver,Consumer,2022-10-19
+C0285,West,Seattle,Small Business,2021-08-29
+C0286,Central,Denver,Consumer,2023-07-21
+C0287,South,Miami,Consumer,2022-05-11
+C0288,Central,Dallas,Small Business,2022-07-22
+C0289,South,Atlanta,Consumer,2022-11-21
+C0290,East,Boston,Consumer,2022-11-05
+C0291,East,Boston,Consumer,2021-03-27
+C0292,East,Boston,Corporate,2022-03-14
+C0293,East,Philadelphia,Consumer,2022-02-13
+C0294,West,Los Angeles,Consumer,2022-03-08
+C0295,West,Seattle,Corporate,2021-06-02
+C0296,Central,Denver,Consumer,2021-02-04
+C0297,Central,Denver,Consumer,2023-11-14
+C0298,East,Philadelphia,Corporate,2022-06-16
+C0299,Central,Dallas,Consumer,2022-10-20
+C0300,West,Seattle,Consumer,2022-04-23
+C0301,Central,Chicago,Consumer,2022-11-23
+C0302,East,New York,Small Business,2021-02-02
+C0303,East,,Corporate,2022-07-05
+C0304,East,New York,Consumer,2021-07-16
+C0305,Central,Chicago,Consumer,2021-11-27
+C0306,East,Boston,Consumer,2022-01-31
+C0307,West,Los Angeles,Consumer,2022-10-21
+C0308,Central,Chicago,Consumer,2023-12-01
+C0309,East,Philadelphia,Consumer,2023-05-26
+C0310,Central,Denver,Consumer,2022-01-18
+C0311,South,Miami,Consumer,2023-10-10
+C0312,West,San Francisco,Consumer,2021-01-15
+C0313,West,Seattle,Corporate,2022-06-08
+C0314,East,New York,Small Business,2022-07-08
+C0315,East,Boston,Corporate,2022-06-24
+C0316,Central,Dallas,Consumer,2022-01-03
+C0317,Central,Dallas,Small Business,2021-10-11
+C0318,East,Boston,Consumer,2022-03-29
+C0319,East,Boston,Consumer,2023-09-09
+C0320,East,Boston,Consumer,2022-12-22
+C0321,South,Miami,Small Business,2022-08-03
+C0322,West,San Francisco,Consumer,2022-05-28
+C0323,Central,Denver,Small Business,2022-09-20
+C0324,West,San Francisco,Consumer,2021-10-01
+C0325,East,Boston,Consumer,2021-02-27
+C0326,West,Seattle,Consumer,2021-05-03
+C0327,South,Charlotte,Consumer,2022-11-03
+C0328,West,Los Angeles,Consumer,2023-10-29
+C0329,West,Seattle,Small Business,2021-01-07
+C0330,East,Philadelphia,Corporate,2023-07-21
+C0331,East,New York,Consumer,2022-10-06
+C0332,East,Boston,Corporate,2022-03-30
+C0333,East,Boston,Consumer,2022-12-19
+C0334,West,San Francisco,Consumer,2022-09-23
+C0335,West,Los Angeles,Small Business,2022-11-08
+C0336,East,New York,Consumer,2021-01-08
+C0337,West,Seattle,Consumer,2021-01-27
+C0338,East,Boston,Corporate,2023-03-31
+C0339,South,Atlanta,Corporate,2023-04-29
+C0340,Central,Dallas,Small Business,2023-03-13
+C0341,East,New York,Small Business,2022-09-23
+C0342,Central,Denver,Consumer,2021-04-20
+C0343,East,Philadelphia,Consumer,2021-10-17
+C0344,South,Atlanta,Consumer,2022-06-07
+C0345,West,San Francisco,Consumer,2021-10-07
+C0346,West,San Francisco,Consumer,2021-03-13
+C0347,East,Boston,Consumer,2023-05-12
+C0348,West,Los Angeles,Consumer,2021-10-14
+C0349,East,Philadelphia,Consumer,2023-09-15
+C0350,East,Philadelphia,Small Business,2022-08-19
+C0351,South,Charlotte,Consumer,2022-10-17
+C0352,Central,Denver,Small Business,2021-01-01
+C0353,West,San Francisco,Consumer,2023-07-04
+C0354,Central,Chicago,Corporate,2023-07-29
+C0355,Central,Dallas,Small Business,2023-06-16
+C0356,Central,Dallas,Consumer,2021-11-13
+C0357,East,Boston,Consumer,2022-03-27
+C0358,Central,Chicago,Corporate,2021-12-07
+C0359,East,Philadelphia,Small Business,2023-08-16
+C0360,West,Los Angeles,Consumer,2023-02-15
+C0361,Central,Dallas,Consumer,2023-04-24
+C0362,Central,Chicago,Consumer,2022-11-13
+C0363,West,Los Angeles,Small Business,2023-11-18
+C0364,West,Seattle,Consumer,2022-04-25
+C0365,Central,Chicago,Corporate,2022-06-10
+C0366,West,Seattle,Consumer,2021-04-19
+C0367,South,Charlotte,Consumer,2021-09-07
+C0368,South,Miami,Consumer,2021-09-22
+C0369,East,Boston,Consumer,2022-01-05
+C0370,West,San Francisco,Corporate,2021-02-22
+C0371,West,San Francisco,Corporate,2022-08-25
+C0372,East,New York,Small Business,2021-01-02
+C0373,East,Philadelphia,Consumer,2021-10-04
+C0374,Central,Chicago,Consumer,2023-05-25
+C0375,Central,Dallas,Consumer,2023-09-06
+C0376,West,San Francisco,Consumer,2022-03-03
+C0377,South,Atlanta,Consumer,2021-01-05
+C0378,West,Seattle,Consumer,2021-02-08
+C0379,West,Los Angeles,Consumer,2023-08-19
+C0380,East,New York,Corporate,2021-06-22
+C0381,West,Los Angeles,Consumer,2021-05-08
+C0382,East,New York,Consumer,2021-08-19
+C0383,South,Charlotte,Consumer,2022-07-25
+C0384,Central,Denver,Consumer,2023-05-03
+C0385,East,Philadelphia,Consumer,2021-07-16
+C0386,West,Seattle,Consumer,2022-08-05
+C0387,South,Miami,Consumer,2021-01-26
+C0388,South,,Small Business,2023-04-03
+C0389,West,Los Angeles,Consumer,2023-08-14
+C0390,East,Philadelphia,Consumer,2022-11-26
+C0391,West,San Francisco,Small Business,2022-09-20
+C0392,West,Seattle,Consumer,2023-12-01
+C0393,Central,Denver,Consumer,2021-04-20
+C0394,South,Charlotte,Consumer,2023-01-15
+C0395,South,Atlanta,Consumer,2022-09-23
+C0396,East,Philadelphia,Consumer,2021-09-08
+C0397,Central,Denver,Consumer,2023-04-28
+C0398,West,Los Angeles,Corporate,2022-06-25
+C0399,Central,Denver,Consumer,2022-11-02
+C0400,South,Charlotte,Corporate,2023-09-23
+C0401,East,New York,Consumer,2022-10-07
+C0402,East,Philadelphia,Consumer,2023-08-15
+C0403,West,Los Angeles,Consumer,2021-06-27
+C0404,East,Boston,Consumer,2022-08-17
+C0405,East,Boston,Consumer,2021-12-02
+C0406,Central,Dallas,Consumer,2021-06-12
+C0407,Central,Denver,Consumer,2022-03-21
+C0408,South,Miami,Consumer,2022-08-03
+C0409,Central,Chicago,Small Business,2022-12-17
+C0410,West,San Francisco,Corporate,2022-06-24
+C0411,East,Boston,Consumer,2023-07-06
+C0412,West,Los Angeles,Small Business,2021-08-31
+C0413,South,Miami,Corporate,2021-08-26
+C0414,Central,Dallas,Small Business,2023-02-03
+C0415,Central,Dallas,Consumer,2022-07-28
+C0416,South,Charlotte,Small Business,2023-04-14
+C0417,East,Boston,Consumer,2022-01-15
+C0418,East,Philadelphia,Corporate,2022-11-24
+C0419,South,Miami,Corporate,2022-09-06
+C0420,West,San Francisco,Consumer,2022-10-21
+C0421,East,Philadelphia,Consumer,2021-11-24
+C0422,South,,Consumer,2021-05-21
+C0423,East,Boston,Corporate,2022-06-12
+C0424,West,San Francisco,Consumer,2022-12-15
+C0425,Central,Denver,Consumer,2021-04-02
+C0426,Central,Chicago,Consumer,2022-12-25
+C0427,East,Boston,Small Business,2021-09-08
+C0428,Central,Dallas,Corporate,2021-01-09
+C0429,West,Seattle,Small Business,2022-01-25
+C0430,East,Boston,Consumer,2021-07-04
+C0431,South,Miami,Corporate,2021-07-06
+C0432,East,Philadelphia,Consumer,2021-02-24
+C0433,West,Seattle,Consumer,2023-10-19
+C0434,South,Charlotte,Consumer,2021-01-14
+C0435,East,Boston,Consumer,2022-09-11
+C0436,Central,Chicago,Small Business,2022-06-27
+C0437,East,Philadelphia,Consumer,2023-04-12
+C0438,South,Charlotte,Consumer,2022-05-30
+C0439,South,Charlotte,Consumer,2023-03-01
+C0440,West,Los Angeles,Consumer,2021-03-02
+C0441,Central,Denver,Small Business,2022-12-04
+C0442,Central,Dallas,Small Business,2023-09-01
+C0443,South,Atlanta,Consumer,2021-04-03
+C0444,East,Philadelphia,Consumer,2022-04-16
+C0445,South,Charlotte,Small Business,2023-12-30
+C0446,West,Los Angeles,Consumer,2021-04-21
+C0447,Central,Chicago,Small Business,2023-10-26
+C0448,South,Miami,Consumer,2022-03-29
+C0449,East,New York,Consumer,2023-05-08
+C0450,East,New York,Small Business,2022-01-02
+C0451,West,Seattle,Consumer,2022-11-19
+C0452,West,San Francisco,Consumer,2023-02-10
+C0453,South,Atlanta,Consumer,2022-05-13
+C0454,Central,Chicago,Consumer,2022-10-25
+C0455,Central,Denver,Consumer,2021-02-09
+C0456,West,Los Angeles,Small Business,2022-02-27
+C0457,Central,Dallas,Consumer,2022-07-26
+C0458,South,Charlotte,Corporate,2021-10-17
+C0459,West,Seattle,Small Business,2021-06-04
+C0460,East,Boston,Consumer,2022-10-09
+C0461,Central,Denver,Corporate,2021-05-18
+C0462,South,Miami,Small Business,2021-08-11
+C0463,East,Boston,Consumer,2022-09-23
+C0464,East,Boston,Corporate,2021-01-06
+C0465,South,Atlanta,Corporate,2023-07-26
+C0466,South,Atlanta,Consumer,2021-09-27
+C0467,East,New York,Corporate,2021-06-19
+C0468,Central,Dallas,Corporate,2021-10-26
+C0469,Central,Dallas,Consumer,2023-02-23
+C0470,South,Miami,Consumer,2021-06-29
+C0471,West,Seattle,Corporate,2023-10-26
+C0472,East,Boston,Small Business,2022-04-04
+C0473,Central,Dallas,Consumer,2022-05-25
+C0474,East,Boston,Consumer,2021-02-08
+C0475,West,Los Angeles,Consumer,2021-05-12
+C0476,South,Miami,Consumer,2021-02-19
+C0477,Central,Denver,Small Business,2022-11-06
+C0478,Central,Dallas,Corporate,2021-12-21
+C0479,West,San Francisco,Corporate,2023-06-25
+C0480,West,Los Angeles,Corporate,2023-02-14
+C0481,East,New York,Consumer,2021-12-26
+C0482,Central,Dallas,Consumer,2023-01-14
+C0483,West,San Francisco,Small Business,2021-01-02
+C0484,East,Philadelphia,Consumer,2023-07-26
+C0485,East,Philadelphia,Corporate,2023-03-03
+C0486,West,San Francisco,Small Business,2023-06-04
+C0487,West,Seattle,Corporate,2023-01-08
+C0488,East,Philadelphia,Consumer,2022-06-15
+C0489,East,Boston,Consumer,2022-05-22
+C0490,South,Atlanta,Consumer,2022-07-21
+C0491,West,Los Angeles,Corporate,2022-04-11
+C0492,West,Los Angeles,Consumer,2021-02-10
+C0493,South,Charlotte,Consumer,2022-10-24
+C0494,South,Miami,Corporate,2023-07-09
+C0495,East,New York,Corporate,2021-07-16
+C0496,East,Boston,Corporate,2022-02-03
+C0497,East,New York,Consumer,2022-01-05
+C0498,West,San Francisco,Consumer,2021-05-09
+C0499,East,Philadelphia,Consumer,2021-05-03
+C0500,East,Philadelphia,Consumer,2022-11-03
+C0501,East,New York,Corporate,2022-09-27
+C0502,Central,Dallas,Consumer,2021-05-27
+C0503,West,Seattle,Consumer,2023-12-24
+C0504,West,Los Angeles,Consumer,2023-09-30
+C0505,West,San Francisco,Corporate,2023-08-06
+C0506,South,Charlotte,Consumer,2023-10-30
+C0507,West,Seattle,Corporate,2023-09-16
+C0508,East,New York,Corporate,2023-04-07
+C0509,Central,Chicago,Consumer,2023-10-01
+C0510,Central,Denver,Consumer,2022-08-12
+C0511,Central,Denver,Consumer,2023-04-29
+C0512,Central,Dallas,Consumer,2022-11-22
+C0513,East,Boston,Consumer,2023-01-18
+C0514,West,San Francisco,Corporate,2022-06-20
+C0515,West,Seattle,Corporate,2023-05-11
+C0516,Central,Chicago,Consumer,2021-07-13
+C0517,Central,Denver,Consumer,2021-02-16
+C0518,South,Charlotte,Consumer,2023-08-03
+C0519,East,Philadelphia,Small Business,2022-09-24
+C0520,Central,Chicago,Corporate,2021-09-03
+C0521,East,Boston,Small Business,2022-06-26
+C0522,South,Atlanta,Small Business,2022-06-05
+C0523,West,Los Angeles,Consumer,2022-09-18
+C0524,West,San Francisco,Consumer,2023-04-26
+C0525,South,Charlotte,Consumer,2021-10-22
+C0526,Central,Chicago,Small Business,2023-02-22
+C0527,South,Miami,Corporate,2023-06-23
+C0528,Central,Denver,Consumer,2022-08-03
+C0529,West,Los Angeles,Corporate,2021-02-26
+C0530,East,New York,Consumer,2023-07-23
+C0531,Central,Denver,Small Business,2023-05-23
+C0532,East,New York,Consumer,2023-06-17
+C0533,Central,Denver,Corporate,2021-09-01
+C0534,East,New York,Small Business,2023-06-30
+C0535,West,Los Angeles,Consumer,2022-07-15
+C0536,West,Seattle,Consumer,2023-01-13
+C0537,East,New York,Consumer,2022-04-19
+C0538,East,New York,Corporate,2021-10-13
+C0539,East,Philadelphia,Small Business,2023-10-13
+C0540,West,Los Angeles,Corporate,2023-08-06
+C0541,West,San Francisco,Consumer,2021-01-23
+C0542,South,Charlotte,Corporate,2021-12-15
+C0543,East,Boston,Corporate,2023-06-14
+C0544,West,San Francisco,Small Business,2022-09-11
+C0545,Central,Chicago,Small Business,2022-05-08
+C0546,South,Charlotte,Small Business,2022-05-24
+C0547,East,Boston,Corporate,2023-09-10
+C0548,Central,Chicago,Small Business,2021-12-07
+C0549,South,Miami,Consumer,2023-01-10
+C0550,Central,,Corporate,2023-07-19
+C0551,West,Seattle,Corporate,2022-12-07
+C0552,East,Boston,Consumer,2023-08-21
+C0553,West,Los Angeles,Consumer,2022-07-30
+C0554,West,San Francisco,Consumer,2023-01-07
+C0555,West,Seattle,Consumer,2021-06-04
+C0556,East,Boston,Consumer,2022-10-01
+C0557,East,Philadelphia,Consumer,2022-03-10
+C0558,Central,Denver,Consumer,2021-02-19
+C0559,East,Philadelphia,Consumer,2023-11-27
+C0560,West,San Francisco,Consumer,2021-08-19
+C0561,East,Philadelphia,Consumer,2022-09-29
+C0562,East,Boston,Small Business,2022-08-29
+C0563,West,San Francisco,Consumer,2021-02-28
+C0564,Central,Chicago,Small Business,2021-08-03
+C0565,East,New York,Corporate,2021-07-19
+C0566,Central,Denver,Consumer,2021-06-11
+C0567,South,Miami,Consumer,2023-03-31
+C0568,West,San Francisco,Consumer,2022-02-03
+C0569,Central,Chicago,Consumer,2021-05-30
+C0570,East,New York,Consumer,2022-07-29
+C0571,South,Atlanta,Small Business,2021-11-23
+C0572,South,Charlotte,Consumer,2022-05-20
+C0573,Central,Dallas,Consumer,2022-06-05
+C0574,South,Charlotte,Consumer,2021-04-10
+C0575,East,Boston,Consumer,2021-09-01
+C0576,East,Philadelphia,Corporate,2023-12-02
+C0577,Central,Chicago,Corporate,2023-08-22
+C0578,West,San Francisco,Consumer,2023-10-22
+C0579,Central,Denver,Consumer,2021-05-18
+C0580,East,New York,Consumer,2022-01-26
+C0581,East,Philadelphia,Consumer,2021-02-28
+C0582,East,Philadelphia,Consumer,2022-10-21
+C0583,South,Atlanta,Consumer,2021-12-04
+C0584,West,Los Angeles,Corporate,2021-07-24
+C0585,East,New York,Consumer,2021-07-13
+C0586,South,Miami,Consumer,2023-06-16
+C0587,West,Seattle,Consumer,2021-09-07
+C0588,East,New York,Small Business,2021-01-27
+C0589,Central,Chicago,Consumer,2023-06-29
+C0590,South,Miami,Small Business,2021-01-10
+C0591,West,San Francisco,Small Business,2023-12-15
+C0592,South,Atlanta,Consumer,2021-03-11
+C0593,East,Philadelphia,Consumer,2021-01-07
+C0594,Central,Chicago,Corporate,2021-06-07
+C0595,West,Los Angeles,Consumer,2022-06-11
+C0596,South,Atlanta,Consumer,2023-12-20
+C0597,West,Seattle,Consumer,2023-12-24
+C0598,West,Seattle,Consumer,2022-10-04
+C0599,East,Boston,Small Business,2022-03-09
+C0600,East,Philadelphia,Corporate,2023-02-08
+C0601,East,Philadelphia,Small Business,2023-12-01
+C0602,East,Philadelphia,Consumer,2022-09-18
+C0603,West,Seattle,Consumer,2023-05-27
+C0604,South,Atlanta,Consumer,2023-01-31
+C0605,Central,Chicago,Consumer,2022-12-21
+C0606,East,New York,Small Business,2022-08-22
+C0607,East,Boston,Consumer,2022-11-06
+C0608,Central,Dallas,Small Business,2022-04-12
+C0609,East,New York,Consumer,2021-12-19
+C0610,West,Los Angeles,Corporate,2023-05-13
+C0611,East,Philadelphia,Consumer,2021-02-19
+C0612,West,Seattle,Consumer,2023-11-10
+C0613,West,,Consumer,2022-11-11
+C0614,West,San Francisco,Consumer,2023-03-12
+C0615,Central,Dallas,Small Business,2022-03-31
+C0616,East,Philadelphia,Consumer,2021-06-17
+C0617,South,Miami,Consumer,2023-09-29
+C0618,West,Seattle,Consumer,2023-08-11
+C0619,East,New York,Corporate,2022-07-07
+C0620,East,New York,Small Business,2022-05-29
+C0621,East,Philadelphia,Consumer,2023-12-28
+C0622,Central,Dallas,Consumer,2023-10-12
+C0623,West,Seattle,Consumer,2022-10-06
+C0624,East,Boston,Consumer,2023-04-16
+C0625,West,Seattle,Consumer,2022-12-17
+C0626,East,Philadelphia,Corporate,2022-11-22
+C0627,South,Atlanta,Consumer,2023-09-27
+C0628,Central,Chicago,Consumer,2022-09-22
+C0629,Central,Denver,Consumer,2023-01-12
+C0630,Central,Dallas,Small Business,2023-03-17
+C0631,West,Los Angeles,Consumer,2022-07-10
+C0632,Central,Denver,Small Business,2022-06-10
+C0633,West,San Francisco,Consumer,2021-07-21
+C0634,South,Miami,Corporate,2023-03-12
+C0635,East,New York,Consumer,2022-05-04
+C0636,East,Boston,Consumer,2021-09-21
+C0637,East,Philadelphia,Corporate,2021-11-18
+C0638,South,Charlotte,Consumer,2022-02-23
+C0639,Central,Chicago,Consumer,2021-06-14
+C0640,West,Seattle,Small Business,2022-12-15
+C0641,East,Boston,Consumer,2022-11-26
+C0642,South,Miami,Consumer,2023-01-23
+C0643,East,Philadelphia,Consumer,2023-01-16
+C0644,West,Seattle,Corporate,2022-05-08
+C0645,Central,Chicago,Corporate,2021-04-20
+C0646,South,Charlotte,Consumer,2022-01-09
+C0647,East,Philadelphia,Consumer,2021-06-27
+C0648,East,Philadelphia,Small Business,2022-11-13
+C0649,East,New York,Corporate,2022-05-16
+C0650,West,San Francisco,Small Business,2021-04-09
+C0651,Central,Denver,Consumer,2023-04-02
+C0652,South,Charlotte,Consumer,2022-07-07
+C0653,Central,Chicago,Consumer,2021-06-27
+C0654,East,Philadelphia,Small Business,2021-06-07
+C0655,South,Atlanta,Corporate,2021-03-20
+C0656,West,Los Angeles,Consumer,2022-01-31
+C0657,West,Seattle,Consumer,2023-01-20
+C0658,East,Philadelphia,Consumer,2023-11-27
+C0659,West,San Francisco,Corporate,2022-09-03
+C0660,East,Philadelphia,Consumer,2021-10-03
+C0661,East,Philadelphia,Corporate,2022-02-19
+C0662,East,Boston,Consumer,2021-07-27
+C0663,Central,Chicago,Consumer,2023-01-06
+C0664,South,Atlanta,Consumer,2021-09-05
+C0665,South,Miami,Consumer,2021-11-17
+C0666,Central,Denver,Consumer,2021-10-16
+C0667,Central,Denver,Consumer,2023-04-30
+C0668,East,Boston,Consumer,2021-02-11
+C0669,East,Boston,Corporate,2022-04-02
+C0670,East,Boston,Consumer,2022-12-02
+C0671,West,Seattle,Small Business,2022-01-13
+C0672,Central,Denver,Corporate,2023-04-07
+C0673,West,Los Angeles,Consumer,2021-12-12
+C0674,Central,Dallas,Small Business,2021-05-05
+C0675,Central,Dallas,Consumer,2022-10-22
+C0676,West,Seattle,Corporate,2022-05-21
+C0677,East,New York,Corporate,2023-11-12
+C0678,West,San Francisco,Consumer,2021-07-19
+C0679,Central,Denver,Consumer,2023-05-23
+C0680,West,Los Angeles,Consumer,2023-08-11
+C0681,West,Seattle,Consumer,2023-10-22
+C0682,East,New York,Consumer,2022-09-26
+C0683,Central,Denver,Consumer,2021-01-22
+C0684,West,Los Angeles,Small Business,2021-07-19
+C0685,South,Miami,Corporate,2021-03-11
+C0686,East,New York,Consumer,2022-01-16
+C0687,South,Charlotte,Consumer,2022-07-10
+C0688,West,,Corporate,2021-05-10
+C0689,West,San Francisco,Corporate,2022-06-28
+C0690,East,Philadelphia,Corporate,2021-05-07
+C0691,Central,Chicago,Consumer,2023-10-04
+C0692,Central,Chicago,Consumer,2022-02-03
+C0693,Central,Dallas,Consumer,2022-12-16
+C0694,East,Boston,Consumer,2021-11-22
+C0695,Central,Denver,Consumer,2021-12-31
+C0696,East,,Consumer,2023-02-22
+C0697,East,Philadelphia,Small Business,2021-08-24
+C0698,West,Seattle,Consumer,2021-05-23
+C0699,Central,Denver,Corporate,2023-11-07
+C0700,East,Boston,Consumer,2021-06-18
+C0701,East,New York,Consumer,2022-11-19
+C0702,Central,Denver,Small Business,2022-02-03
+C0703,West,Seattle,Consumer,2021-09-16
+C0704,East,Boston,Consumer,2022-12-13
+C0705,South,Charlotte,Consumer,2021-03-05
+C0706,West,Seattle,Corporate,2021-01-31
+C0707,Central,Dallas,Small Business,2021-06-09
+C0708,West,Los Angeles,Consumer,2022-08-29
+C0709,Central,Chicago,Small Business,2022-11-13
+C0710,South,Atlanta,Consumer,2023-05-13
+C0711,West,Seattle,Corporate,2022-03-16
+C0712,West,San Francisco,Corporate,2023-06-09
+C0713,West,San Francisco,Small Business,2023-06-23
+C0714,South,Miami,Consumer,2022-10-20
+C0715,Central,Denver,Consumer,2022-04-12
+C0716,Central,Denver,Consumer,2023-11-20
+C0717,East,Philadelphia,Corporate,2022-11-02
+C0718,Central,Dallas,Corporate,2021-05-31
+C0719,West,Los Angeles,Consumer,2022-10-01
+C0720,East,Boston,Corporate,2022-11-13
+C0721,East,Philadelphia,Corporate,2023-11-07
+C0722,South,Atlanta,Corporate,2023-04-05
+C0723,South,Miami,Consumer,2022-01-27
+C0724,South,Miami,Consumer,2022-10-30
+C0725,West,San Francisco,Consumer,2021-11-04
+C0726,West,San Francisco,Small Business,2022-04-22
+C0727,South,Miami,Consumer,2023-05-31
+C0728,South,Charlotte,Consumer,2021-03-18
+C0729,West,Los Angeles,Consumer,2023-12-17
+C0730,East,Boston,Small Business,2022-03-18
+C0731,East,Philadelphia,Consumer,2022-03-05
+C0732,West,Seattle,Corporate,2022-08-25
+C0733,West,San Francisco,Consumer,2023-12-24
+C0734,Central,Dallas,Consumer,2023-08-29
+C0735,East,Philadelphia,Consumer,2021-08-26
+C0736,Central,Denver,Consumer,2022-08-10
+C0737,West,San Francisco,Consumer,2021-08-30
+C0738,South,Charlotte,Consumer,2022-03-11
+C0739,West,Seattle,Consumer,2021-10-27
+C0740,West,Seattle,Consumer,2022-12-31
+C0741,Central,Chicago,Corporate,2023-05-19
+C0742,West,Seattle,Consumer,2022-02-02
+C0743,East,New York,Consumer,2022-12-19
+C0744,East,New York,Consumer,2021-01-23
+C0745,Central,Dallas,Consumer,2021-02-17
+C0746,East,Philadelphia,Consumer,2023-02-25
+C0747,West,Seattle,Consumer,2023-08-03
+C0748,South,Charlotte,Small Business,2023-01-11
+C0749,Central,Denver,Consumer,2023-11-21
+C0750,Central,Chicago,Corporate,2022-03-28
+C0751,West,Seattle,Consumer,2021-06-17
+C0752,Central,Denver,Small Business,2023-12-26
+C0753,South,Atlanta,Corporate,2023-12-30
+C0754,West,Seattle,Small Business,2022-12-28
+C0755,Central,Denver,Corporate,2021-07-20
+C0756,South,Miami,Consumer,2022-12-28
+C0757,Central,Chicago,Consumer,2022-11-24
+C0758,Central,Denver,Consumer,2023-11-21
+C0759,East,Philadelphia,Corporate,2022-06-17
+C0760,West,Seattle,Consumer,2021-06-03
+C0761,East,Philadelphia,Small Business,2022-01-02
+C0762,East,New York,Consumer,2022-10-19
+C0763,Central,Chicago,Consumer,2021-12-02
+C0764,South,Atlanta,Consumer,2021-11-28
+C0765,West,Los Angeles,Consumer,2021-03-01
+C0766,East,Philadelphia,Consumer,2021-06-25
+C0767,East,Philadelphia,Consumer,2023-04-05
+C0768,West,San Francisco,Consumer,2022-12-09
+C0769,Central,Chicago,Corporate,2022-07-29
+C0770,Central,Dallas,Corporate,2022-04-22
+C0771,East,New York,Consumer,2021-03-31
+C0772,South,Miami,Corporate,2022-09-22
+C0773,South,Atlanta,Corporate,2023-08-13
+C0774,West,Los Angeles,Consumer,2022-04-03
+C0775,South,Atlanta,Consumer,2021-03-20
+C0776,East,Philadelphia,Consumer,2021-11-26
+C0777,Central,Dallas,Consumer,2021-05-07
+C0778,Central,Chicago,Corporate,2021-08-24
+C0779,West,Seattle,Consumer,2022-08-18
+C0780,Central,Denver,Small Business,2021-02-14
+C0781,West,Seattle,Consumer,2022-08-11
+C0782,East,New York,Corporate,2021-02-08
+C0783,South,Atlanta,Consumer,2022-07-08
+C0784,Central,Dallas,Consumer,2021-02-21
+C0785,West,Seattle,Corporate,2021-10-23
+C0786,Central,Dallas,Consumer,2021-12-31
+C0787,East,Philadelphia,Corporate,2021-03-11
+C0788,South,Atlanta,Corporate,2021-08-13
+C0789,East,Boston,Consumer,2021-06-28
+C0790,East,Boston,Small Business,2023-03-20
+C0791,South,Charlotte,Small Business,2023-05-13
+C0792,East,New York,Consumer,2022-06-13
+C0793,East,New York,Corporate,2023-03-25
+C0794,West,Seattle,Corporate,2021-03-24
+C0795,East,Boston,Consumer,2022-02-03
+C0796,West,Seattle,Consumer,2022-08-22
+C0797,West,Los Angeles,Consumer,2022-03-22
+C0798,South,Charlotte,Corporate,2021-12-06
+C0799,West,Seattle,Consumer,2023-12-28
+C0800,West,Los Angeles,Corporate,2023-03-12
